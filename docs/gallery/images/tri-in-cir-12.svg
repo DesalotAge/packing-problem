@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-cir-12 · Equilateral triangles in a circle · Certified</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<circle r="275" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-14.1620,100.4134 54.1080,269.6244 -126.5681,244.1424" fill="#55408f"/>
+<polygon points="-14.1620,100.4134 166.5141,125.8953 54.1080,269.6244" fill="#9281dc"/>
+<polygon points="-101.0067,9.0024 -84.8085,190.7462 -250.3023,113.9024" fill="#55408f"/>
+<polygon points="92.5237,-3.5496 274.9861,-2.7604 183.0715,154.8622" fill="#9281dc"/>
+<polygon points="75.1664,-46.5705 143.4364,122.6405 -37.2397,97.1585" fill="#55408f"/>
+<polygon points="-129.6882,-49.2623 52.3768,-37.1990 -49.1028,114.4422" fill="#9281dc"/>
+<polygon points="-266.5006,-67.8414 -101.0067,9.0024 -250.3023,113.9024" fill="#55408f"/>
+<polygon points="184.4384,-161.1721 274.9861,-2.7604 92.5237,-3.5496" fill="#9281dc"/>
+<polygon points="17.8572,-189.1958 200.3197,-188.4066 108.4050,-30.7840" fill="#55408f"/>
+<polygon points="8.8937,-204.8773 99.4415,-46.4655 -83.0210,-47.2547" fill="#9281dc"/>
+<polygon points="-165.3745,-219.7186 -84.4080,-56.2023 -266.5006,-67.8414" fill="#55408f"/>
+<polygon points="-165.3745,-219.7186 17.0880,-218.9294 -74.8267,-61.3069" fill="#9281dc"/>
+</g></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>dom-in-hex-6 · Dominoes in a hexagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,-0.0000 137.5000,238.1570 -137.5000,238.1570 -275.0000,0.0000 -137.5000,-238.1570 137.5000,-238.1570" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-137.5000,-238.1570 65.9550,-195.4932 44.6231,-93.7658 -158.8319,-136.4295" fill="#a34031"/>
+<polygon points="68.6193,-138.4850 251.7940,-40.1939 202.6485,51.3934 19.4738,-46.8977" fill="#ed8851"/>
+<polygon points="49.1994,-30.9370 232.3790,67.3449 183.2381,158.9347 0.0584,60.6528" fill="#a34031"/>
+<polygon points="-217.7807,99.0983 -37.7472,-4.8345 14.2192,85.1823 -165.8143,189.1151" fill="#ed8851"/>
+<polygon points="-192.2060,-143.4035 11.2539,-100.7632 -10.0663,0.9668 -213.5261,-41.6736" fill="#a34031"/>
+<polygon points="-70.7192,134.2170 137.1609,134.2128 137.1630,238.1528 -70.7171,238.1570" fill="#ed8851"/>
+</g></g>
+</svg>

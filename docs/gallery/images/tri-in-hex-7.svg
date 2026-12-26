@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-hex-7 · Equilateral triangles in a hexagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,-0.0000 137.5000,238.1570 -137.5000,238.1570 -275.0000,0.0000 -137.5000,-238.1570 137.5000,-238.1570" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="30.1200,-147.4763 -132.2218,-47.6535 -137.5000,-238.1570" fill="#55408f"/>
+<polygon points="195.4963,-137.7044 27.5254,-47.6754 33.5435,-238.1570" fill="#9281dc"/>
+<polygon points="274.9997,-0.0006 112.8325,100.1056 107.2215,-90.3884" fill="#55408f"/>
+<polygon points="-55.0369,0.0000 -222.8209,90.3768 -217.1975,-100.1169" fill="#9281dc"/>
+<polygon points="109.9822,3.3381 -57.8852,93.5599 -52.0859,-96.9285" fill="#55408f"/>
+<polygon points="189.7370,147.6798 22.0071,238.1570 27.5165,47.6600" fill="#9281dc"/>
+<polygon points="24.8916,138.4134 -137.5174,238.1269 -142.6673,47.6199" fill="#55408f"/>
+</g></g>
+</svg>

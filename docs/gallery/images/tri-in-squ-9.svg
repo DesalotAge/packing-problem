@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-squ-9 · Equilateral triangles in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-60.0286,-204.8994 -228.2232,-53.7790 -275.0000,-275.0000" fill="#55408f"/>
+<polygon points="157.6001,-275.0000 44.5440,-79.1809 -68.5123,-274.9999" fill="#9281dc"/>
+<polygon points="270.6675,-79.1617 44.5551,-79.2002 157.6447,-275.0000" fill="#55408f"/>
+<polygon points="-44.7849,44.8074 -259.6427,-25.6407 -91.2040,-176.4889" fill="#9281dc"/>
+<polygon points="151.4307,-67.8365 18.3389,114.9567 -73.4188,-91.7008" fill="#55408f"/>
+<polygon points="275.0000,144.4500 79.1804,31.3947 274.9989,-81.6624" fill="#9281dc"/>
+<polygon points="-79.1809,78.5491 -275.0000,191.6052 -274.9999,-34.5072" fill="#55408f"/>
+<polygon points="101.4361,183.9831 -110.6532,262.3726 -72.4959,39.5031" fill="#9281dc"/>
+<polygon points="275.0000,275.0000 48.8876,274.9967 161.9466,79.1793" fill="#55408f"/>
+</g></g>
+</svg>

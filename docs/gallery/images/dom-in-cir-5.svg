@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>dom-in-cir-5 · Dominoes in a circle · Certified</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<circle r="275" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-48.3291,165.9945 168.7620,37.5402 232.9892,146.0857 15.8981,274.5401" fill="#a34031"/>
+<polygon points="8.3264,-119.2112 7.3733,133.0350 -118.7498,132.5585 -117.7967,-119.6878" fill="#ed8851"/>
+<polygon points="-117.7707,-126.5699 -118.7238,125.6763 -244.8470,125.1997 -243.8938,-127.0465" fill="#a34031"/>
+<polygon points="259.9826,37.8849 7.7364,36.9317 8.2130,-89.1914 260.4592,-88.2383" fill="#ed8851"/>
+<polygon points="-71.1632,-265.6328 175.2932,-211.8898 148.4217,-88.6616 -98.0347,-142.4046" fill="#a34031"/>
+</g></g>
+</svg>

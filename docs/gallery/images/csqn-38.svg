@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>csqn-38 · Prescribed radii in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<circle cx="-263.3557" cy="221.8767" r="2.09672" fill="#20a78f"/>
+<circle cx="-206.7000" cy="177.3595" r="4.19345" fill="#20a78f"/>
+<circle cx="-37.0069" cy="-5.7960" r="6.29017" fill="#20a78f"/>
+<circle cx="-120.1511" cy="107.4840" r="8.38689" fill="#20a78f"/>
+<circle cx="-263.3675" cy="-263.5785" r="10.48361" fill="#20a78f"/>
+<circle cx="262.2533" cy="-262.2533" r="12.58034" fill="#20a78f"/>
+<circle cx="-135.0117" cy="-260.3229" r="14.67706" fill="#20a78f"/>
+<circle cx="258.2262" cy="151.2181" r="16.77378" fill="#20a78f"/>
+<circle cx="255.9959" cy="-57.4485" r="18.87050" fill="#20a78f"/>
+<circle cx="113.4214" cy="-254.0328" r="20.96723" fill="#20a78f"/>
+<circle cx="251.7774" cy="-109.1095" r="23.06395" fill="#20a78f"/>
+<circle cx="-97.8255" cy="82.4306" r="25.16067" fill="#20a78f"/>
+<circle cx="-247.7426" cy="247.7116" r="27.25739" fill="#20a78f"/>
+<circle cx="-245.6459" cy="191.1389" r="29.35412" fill="#20a78f"/>
+<circle cx="-243.5359" cy="-99.5767" r="31.45084" fill="#095a5d"/>
+<circle cx="-76.9543" cy="241.4524" r="33.54756" fill="#095a5d"/>
+<circle cx="-177.1342" cy="-88.3746" r="35.64428" fill="#095a5d"/>
+<circle cx="115.6110" cy="237.1430" r="37.74101" fill="#095a5d"/>
+<circle cx="235.1254" cy="-2.5708" r="39.83773" fill="#095a5d"/>
+<circle cx="194.8128" cy="-73.7157" r="41.93445" fill="#095a5d"/>
+<circle cx="-84.1689" cy="-230.9688" r="44.03117" fill="#095a5d"/>
+<circle cx="111.1951" cy="-101.7900" r="46.12790" fill="#095a5d"/>
+<circle cx="-226.7754" cy="-20.7747" r="48.22462" fill="#095a5d"/>
+<circle cx="-89.7976" cy="158.5728" r="50.32134" fill="#095a5d"/>
+<circle cx="-170.1606" cy="222.5819" r="52.41807" fill="#095a5d"/>
+<circle cx="220.4852" cy="90.7394" r="54.51479" fill="#095a5d"/>
+<circle cx="-85.6753" cy="-130.3374" r="56.61151" fill="#095a5d"/>
+<circle cx="118.8033" cy="140.5414" r="58.70823" fill="#095a5d"/>
+<circle cx="212.9232" cy="214.1950" r="60.80496" fill="#095a5d"/>
+<circle cx="10.0498" cy="-58.7825" r="62.90168" fill="#095a5d"/>
+<circle cx="16.4382" cy="210.0016" r="64.99840" fill="#095a5d"/>
+<circle cx="-111.3411" cy="-9.3225" r="67.09512" fill="#095a5d"/>
+<circle cx="124.4463" cy="12.7659" r="69.19185" fill="#095a5d"/>
+<circle cx="-1.5431" cy="74.9060" r="71.28857" fill="#095a5d"/>
+<circle cx="-201.6147" cy="98.3131" r="73.38529" fill="#095a5d"/>
+<circle cx="-199.5180" cy="-197.3341" r="75.48201" fill="#095a5d"/>
+<circle cx="32.7222" cy="-197.4213" r="77.57874" fill="#095a5d"/>
+<circle cx="195.3245" cy="-195.3245" r="79.67546" fill="#095a5d"/>
+</g></g>
+</svg>

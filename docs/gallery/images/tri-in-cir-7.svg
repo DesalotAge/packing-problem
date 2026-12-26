@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-cir-7 · Equilateral triangles in a circle · Certified</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<circle r="275" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-247.8803,119.0813 -25.6571,32.1100 -61.4493,268.0466" fill="#55408f"/>
+<polygon points="9.1077,40.0798 171.2543,215.1673 -61.4493,268.0466" fill="#9281dc"/>
+<polygon points="37.0142,17.8687 274.9999,0.2627 171.2543,215.1673" fill="#55408f"/>
+<polygon points="-247.6524,-119.5546 -41.1015,-0.0393 -247.8803,119.0813" fill="#9281dc"/>
+<polygon points="171.6650,-214.8398 274.9999,0.2627 37.0482,-17.7979" fill="#55408f"/>
+<polygon points="-60.9371,-268.1635 -25.5957,-32.1589 -247.6524,-119.5546" fill="#9281dc"/>
+<polygon points="-60.9371,-268.1635 171.6650,-214.8398 9.1842,-40.0623" fill="#55408f"/>
+</g></g>
+</svg>

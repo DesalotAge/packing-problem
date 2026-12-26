@@ -1,0 +1,37 @@
+{
+  "allocation": 300.0,
+  "converted_start_witness_sha256": "c7c5a1455676b3d96e66beb2d8ed499a8b826e3291563eda22034ad907e469c0",
+  "initial_checkpoint_sha256": "997cfec29dd82238cd4380c84e90fa287388c57d73527f6847b59a759e2c7b15",
+  "seed": 218849839,
+  "payload": {
+    "case_id": "cci-1398",
+    "id": "confirm_v1-cci-1398-adaptive_trust-r3",
+    "n": 1398,
+    "family": "circles_in_circle",
+    "radii_mode": "equal",
+    "local_solver_arm": "adaptive_trust",
+    "local_solver_targets": [
+      "20015128908520449/500000000000000",
+      "200151289065189361091479551/5000000000000000000000000",
+      "2001512870836915991479551/50000000000000000000000"
+    ],
+    "lp_backtracking_enabled": true,
+    "search_operators": [
+      "linear_polish",
+      "compression",
+      "linear_polish",
+      "contact_mutation",
+      "boundary_rearrangement",
+      "perturb_polish",
+      "anneal",
+      "remove_reinsert"
+    ],
+    "search_method": "local-solver-v2"
+  },
+  "solver_sha256": {
+    "geometry.py": "692cc2a661dbd92319f5fa8b202599d33e1ecb011b89245955e46fafe96fd324",
+    "local_solver_v2.py": "f3925be05db845fe6751fe71dd57b4397be0a83a815703573dce9e085281356a",
+    "lp_backtracking_v1.py": "056d368feab1c393ea44bb1d61da8bd8d1586a51740d4987f61cbfdc311bf2b5",
+    "search.py": "07ae6b44f2aab5c6047e1d95643a0bc48fee8b56963db1deea3b61b60b2b1fbc"
+  }
+}

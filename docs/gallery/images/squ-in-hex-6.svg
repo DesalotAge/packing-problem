@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>squ-in-hex-6 · Squares in a hexagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,-0.0000 137.5000,238.1570 -137.5000,238.1570 -275.0000,0.0000 -137.5000,-238.1570 137.5000,-238.1570" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-137.4005,-238.1570 -2.1429,-178.6982 -61.6017,-43.4407 -196.8593,-102.8994" fill="#55408f"/>
+<polygon points="23.9945,-238.1570 159.2524,-178.6990 99.7944,-43.4411 -35.4635,-102.8991" fill="#9281dc"/>
+<polygon points="121.0604,-91.8172 256.3179,-32.3584 196.8591,102.8992 61.6016,43.4404" fill="#55408f"/>
+<polygon points="-196.8591,-102.8993 -61.6016,-43.4404 -121.0606,91.8171 -256.3180,32.3581" fill="#9281dc"/>
+<polygon points="-48.7894,-72.5863 86.4686,-13.1285 27.0107,122.1295 -108.2472,62.6716" fill="#55408f"/>
+<polygon points="61.6019,43.4408 196.8595,102.8994 137.4009,238.1570 2.1433,178.6984" fill="#9281dc"/>
+</g></g>
+</svg>

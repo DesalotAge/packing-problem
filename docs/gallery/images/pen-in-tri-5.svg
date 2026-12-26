@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>pen-in-tri-5 · Pentagons in a triangle · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="238.1570,-0.0000 -238.1570,275.0000 -238.1570,-275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-79.1525,-159.4336 -119.3782,-69.1763 -217.6484,-79.5423 -238.1570,-176.2060 -152.5618,-225.5816" fill="#55408f"/>
+<polygon points="53.3046,-79.5795 10.3550,9.4138 -87.5549,-3.9332 -105.1169,-101.1755 -18.0609,-147.9275" fill="#9281dc"/>
+<polygon points="162.7237,43.5514 75.6678,90.3034 4.3022,21.9554 47.2518,-67.0379 145.1617,-53.6909" fill="#55408f"/>
+<polygon points="-86.0957,8.1510 -144.1779,88.0944 -238.1570,57.5587 -238.1570,-41.2567 -144.1779,-71.7923" fill="#9281dc"/>
+<polygon points="13.5821,129.6584 -80.3969,160.1940 -138.4792,80.2507 -80.3969,0.3073 13.5821,30.8430" fill="#55408f"/>
+</g></g>
+</svg>

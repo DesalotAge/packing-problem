@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tan-in-squ-5 · Right isosceles triangles in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-274.0079,-275.0000 -23.7472,-274.0079 -275.0000,-24.7393" fill="#a34031"/>
+<polygon points="-157.7818,-141.0082 53.5889,-275.0000 -23.7900,70.3625" fill="#ed8851"/>
+<polygon points="36.5591,-198.9913 275.0000,-275.0000 112.5678,39.4496" fill="#a34031"/>
+<polygon points="-225.4821,29.6501 19.8327,79.1680 -275.0000,274.9649" fill="#ed8851"/>
+<polygon points="27.2528,27.2553 274.9975,62.6662 -8.1582,275.0000" fill="#a34031"/>
+</g></g>
+</svg>

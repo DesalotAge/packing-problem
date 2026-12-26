@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packing-discovery-engine"
+version = "0.1.0"
+description = "Geometric packing experiments with exact feasibility checks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "psutil>=5.9", "requests>=2.31", "PyYAML>=6"]
+
+[project.optional-dependencies]
+image-seeds = ["Pillow>=10", "opencv-python>=4.9"]
+
+[tool.setuptools.packages.find]
+include = ["packing_engine*"]

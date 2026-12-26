@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>pen-in-cir-5 · Pentagons in a circle · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<circle r="275" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-46.2497,-83.0711 -82.4947,47.2702 -217.6570,53.0769 -264.9469,-73.6758 -159.0114,-157.8199" fill="#55408f"/>
+<polygon points="100.4492,-144.5735 -3.7158,-58.2471 -118.0057,-130.6376 -84.4759,-261.7037 50.5367,-270.3166" fill="#9281dc"/>
+<polygon points="274.5858,-15.0869 166.9254,66.8387 55.7406,-10.2361 94.6851,-139.7965 229.9389,-142.7945" fill="#55408f"/>
+<polygon points="11.3954,175.6749 -96.2651,257.6005 -207.4499,180.5258 -168.5054,50.9653 -33.2516,47.9674" fill="#9281dc"/>
+<polygon points="202.5112,91.5073 163.5667,221.0677 28.3129,224.0657 -16.3340,96.3581 91.3264,14.4325" fill="#55408f"/>
+</g></g>
+</svg>

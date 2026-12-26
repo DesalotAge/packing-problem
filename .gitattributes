@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+evidence/witnesses/*.json linguist-generated=true
+experiments/*/start.json linguist-generated=true
+docs/gallery/images/*.svg linguist-generated=true
+docs/thumbnails/*.png binary linguist-generated=true

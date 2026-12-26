@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-pen-6 · Equilateral triangles in a pentagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="261.5405,0.0000 61.7413,275.0000 -261.5405,169.9593 -261.5405,-169.9593 61.7413,-275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-54.5723,-237.2074 -46.2865,6.5627 -261.5405,-108.1466" fill="#55408f"/>
+<polygon points="160.6817,-122.4981 -46.2865,6.5627 -54.5723,-237.2074" fill="#9281dc"/>
+<polygon points="177.1288,116.1828 -38.1252,1.4735 168.8430,-127.5873" fill="#55408f"/>
+<polygon points="-46.2865,6.5627 -253.2547,135.6235 -261.5405,-108.1466" fill="#9281dc"/>
+<polygon points="-29.8394,245.2436 -245.0934,130.5343 -38.1252,1.4735" fill="#55408f"/>
+<polygon points="177.1288,116.1828 -29.8394,245.2436 -38.1252,1.4735" fill="#9281dc"/>
+</g></g>
+</svg>

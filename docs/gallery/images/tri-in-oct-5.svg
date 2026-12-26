@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-oct-5 · Equilateral triangles in an octagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,0.0000 194.4544,194.4544 0.0000,275.0000 -194.4544,194.4544 -275.0000,0.0000 -194.4544,-194.4544 -0.0000,-275.0000 194.4544,-194.4544" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-3.4021,3.2285 -264.3246,25.7727 -153.3872,-211.4649" fill="#55408f"/>
+<polygon points="218.8702,-131.1785 -15.1180,-13.5421 0.0000,-275.0000" fill="#9281dc"/>
+<polygon points="220.3549,-131.9249 205.2369,129.5330 -13.6333,-14.2885" fill="#55408f"/>
+<polygon points="7.5360,-0.3780 -45.8046,256.0271 -241.1876,81.6302" fill="#9281dc"/>
+<polygon points="202.9190,174.0189 -45.8046,256.0271 7.5360,-0.3780" fill="#55408f"/>
+</g></g>
+</svg>

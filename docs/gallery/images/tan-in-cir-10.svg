@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tan-in-cir-10 · Right isosceles triangles in a circle · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<circle r="275" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-251.7709,-110.6184 -81.2430,-168.0401 -194.3491,59.9095" fill="#a34031"/>
+<polygon points="-76.1764,-264.2388 103.5107,-254.7751 -85.6402,-84.5517" fill="#ed8851"/>
+<polygon points="83.7159,-236.9610 236.0171,-141.1415 -12.1036,-84.6598" fill="#a34031"/>
+<polygon points="116.7583,-54.7550 272.7789,34.8811 27.1223,101.2656" fill="#ed8851"/>
+<polygon points="-249.6337,115.3604 -122.5908,-12.0646 -122.2087,242.4033" fill="#a34031"/>
+<polygon points="-122.6914,-84.4977 57.2445,-84.7598 -122.4294,95.4382" fill="#ed8851"/>
+<polygon points="225.8382,-138.8244 272.7789,34.8811 52.1327,-91.8838" fill="#a34031"/>
+<polygon points="76.5392,87.9115 256.0467,100.3250 64.1257,267.4190" fill="#ed8851"/>
+<polygon points="-114.9883,249.8053 -97.7590,70.6959 64.1210,267.0346" fill="#a34031"/>
+<polygon points="-97.7590,70.6959 41.0702,-43.7745 16.7114,209.5251" fill="#ed8851"/>
+</g></g>
+</svg>

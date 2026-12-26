@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-oct-10 · Equilateral triangles in an octagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,0.0000 194.4544,194.4544 0.0000,275.0000 -194.4544,194.4544 -275.0000,0.0000 -194.4544,-194.4544 -0.0000,-275.0000 194.4544,-194.4544" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-47.0469,-117.3374 -132.0565,44.0648 -229.3301,-110.2568" fill="#55408f"/>
+<polygon points="-0.0000,-275.0000 -9.0326,-92.8030 -162.3035,-191.7240" fill="#9281dc"/>
+<polygon points="153.2771,-176.0887 -9.0212,-92.8025 0.0000,-275.0000" fill="#55408f"/>
+<polygon points="269.1505,14.1219 87.5474,31.3739 163.4083,-134.5250" fill="#9281dc"/>
+<polygon points="50.2256,36.9865 -132.0577,44.0671 -47.0481,-117.3351" fill="#55408f"/>
+<polygon points="96.4305,59.9093 -9.6493,208.3155 -85.1329,42.2446" fill="#9281dc"/>
+<polygon points="151.2934,-108.0328 75.4333,57.8664 -30.3096,-90.7800" fill="#55408f"/>
+<polygon points="194.4544,194.4544 12.8894,176.8058 118.9560,28.3902" fill="#9281dc"/>
+<polygon points="-80.8122,51.7561 -194.4543,194.4544 -261.2136,24.6883" fill="#55408f"/>
+<polygon points="-14.0537,221.5273 -194.4543,194.4544 -80.8082,51.7593" fill="#9281dc"/>
+</g></g>
+</svg>

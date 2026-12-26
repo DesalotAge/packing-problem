@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-hex-11 · Equilateral triangles in a hexagon · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="275.0000,-0.0000 137.5000,238.1570 -137.5000,238.1570 -275.0000,0.0000 -137.5000,-238.1570 137.5000,-238.1570" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-1.5429,-95.4881 -165.9859,-96.0024 -83.3190,-238.1570" fill="#55408f"/>
+<polygon points="-110.5487,-0.0000 -274.9925,0.0130 -192.7819,-142.4059" fill="#9281dc"/>
+<polygon points="81.1239,-237.6427 -1.5429,-95.4881 -83.3190,-238.1570" fill="#55408f"/>
+<polygon points="182.2186,-160.7021 125.3474,-6.4056 20.1583,-132.8057" fill="#9281dc"/>
+<polygon points="5.4717,-95.4328 -77.2239,46.7050 -158.9711,-95.9804" fill="#55408f"/>
+<polygon points="96.0836,-1.3648 39.8340,153.1594 -65.8631,27.1837" fill="#9281dc"/>
+<polygon points="125.3393,-6.3989 -36.7227,21.4871 20.1583,-132.8057" fill="#55408f"/>
+<polygon points="274.9970,-0.0052 112.8076,27.1303 170.4022,-126.8976" fill="#9281dc"/>
+<polygon points="-35.5647,142.8895 -199.5542,130.6759 -106.9821,-5.2364" fill="#55408f"/>
+<polygon points="73.8927,238.1358 -90.5510,238.1570 -8.3475,95.7339" fill="#9281dc"/>
+<polygon points="199.6089,130.5812 37.6628,159.1326 93.9096,4.6074" fill="#55408f"/>
+</g></g>
+</svg>

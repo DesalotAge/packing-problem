@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tan-in-squ-10 · Right isosceles triangles in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-274.9997,-275.0000 -75.2298,-274.9997 -275.0000,-75.2301" fill="#a34031"/>
+<polygon points="-275.0000,-75.2301 -94.4452,-160.7169 -189.5132,105.3246" fill="#ed8851"/>
+<polygon points="-75.2298,-275.0000 124.4677,-269.6232 -80.6066,-75.3025" fill="#a34031"/>
+<polygon points="88.5037,-235.5447 275.0000,-163.9408 16.8998,-49.0484" fill="#ed8851"/>
+<polygon points="-229.6618,172.3924 -127.0542,0.9874 -58.2567,275.0000" fill="#a34031"/>
+<polygon points="-133.3569,-51.8252 49.1531,-133.0540 -52.1281,130.6848" fill="#ed8851"/>
+<polygon points="16.8926,-49.0470 212.9606,-87.3271 55.1727,147.0210" fill="#a34031"/>
+<polygon points="133.7411,30.3304 275.0000,-110.9279 274.9995,171.5893" fill="#ed8851"/>
+<polygon points="-79.9188,188.7179 6.3632,8.5419 100.2572,275.0000" fill="#a34031"/>
+<polygon points="82.0374,223.2946 133.7427,30.3321 275.0000,275.0000" fill="#ed8851"/>
+</g></g>
+</svg>

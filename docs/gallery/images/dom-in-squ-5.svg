@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>dom-in-squ-5 · Dominoes in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-171.7800,-275.0000 34.6599,-68.5601 -68.5601,34.6599 -275.0000,-171.7801" fill="#a34031"/>
+<polygon points="-17.8883,-273.4937 274.0599,-274.5357 274.5810,-128.5616 -17.3673,-127.5196" fill="#ed8851"/>
+<polygon points="-271.2521,271.4985 -274.6806,-20.4315 -128.7156,-22.1458 -125.2871,269.7842" fill="#a34031"/>
+<polygon points="129.0249,274.6911 129.0249,-17.2590 275.0000,-17.2590 275.0000,274.6911" fill="#ed8851"/>
+<polygon points="-16.9501,275.0000 -16.9501,-16.9501 129.0249,-16.9501 129.0249,275.0000" fill="#a34031"/>
+</g></g>
+</svg>

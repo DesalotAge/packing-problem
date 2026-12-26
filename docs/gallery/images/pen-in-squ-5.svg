@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>pen-in-squ-5 · Pentagons in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-32.9379,-144.3721 -131.3441,-25.5615 -274.7489,-82.4368 -264.9717,-236.3983 -115.5244,-274.6764" fill="#55408f"/>
+<polygon points="124.6371,55.9180 -0.1713,146.5966 -124.9796,55.9180 -77.3071,-90.8030 76.9645,-90.8030" fill="#9281dc"/>
+<polygon points="275.0000,-128.2790 150.1916,-37.6004 25.3833,-128.2790 73.0558,-275.0000 227.3275,-275.0000" fill="#55408f"/>
+<polygon points="-25.3833,128.2790 -73.0558,275.0000 -227.3275,275.0000 -275.0000,128.2790 -150.1916,37.6004" fill="#9281dc"/>
+<polygon points="274.8923,128.0378 227.3951,274.8157 73.1236,275.0000 25.2758,128.3360 149.9757,37.5084" fill="#55408f"/>
+</g></g>
+</svg>

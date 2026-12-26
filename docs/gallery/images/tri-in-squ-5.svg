@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>tri-in-squ-5 · Equilateral triangles in a square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="9.3483,-218.4215 -181.8243,-0.4579 -275.0000,-275.0000" fill="#55408f"/>
+<polygon points="172.6565,-20.7436 9.4372,218.8697 -116.4644,-42.2890" fill="#9281dc"/>
+<polygon points="275.0000,-275.0000 130.0392,-23.9195 -14.9226,-274.9995" fill="#55408f"/>
+<polygon points="9.4372,218.8697 -275.0000,274.9998 -181.3915,0.6050" fill="#9281dc"/>
+<polygon points="275.0000,275.0000 -14.1208,253.4536 149.0993,13.8409" fill="#55408f"/>
+</g></g>
+</svg>

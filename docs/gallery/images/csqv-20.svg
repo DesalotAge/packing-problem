@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>csqv-20 · Free radii in a unit square · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="-275.0000,-275.0000 275.0000,-275.0000 275.0000,275.0000 -275.0000,275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<circle cx="-88.4269" cy="230.1183" r="44.88165" fill="#095a5d"/>
+<circle cx="120.5744" cy="-116.7331" r="45.64073" fill="#095a5d"/>
+<circle cx="-114.7331" cy="-112.9553" r="47.11975" fill="#095a5d"/>
+<circle cx="110.4172" cy="92.7460" r="48.78486" fill="#095a5d"/>
+<circle cx="112.5000" cy="-13.7134" r="57.69488" fill="#095a5d"/>
+<circle cx="215.2701" cy="-70.5193" r="59.72994" fill="#095a5d"/>
+<circle cx="-102.7674" cy="-4.6516" r="61.84292" fill="#095a5d"/>
+<circle cx="9.5820" cy="47.1577" r="61.87687" fill="#095a5d"/>
+<circle cx="213.0455" cy="51.1449" r="61.95455" fill="#095a5d"/>
+<circle cx="-212.4701" cy="-63.2511" r="62.52987" fill="#095a5d"/>
+<circle cx="66.4188" cy="-211.4954" r="63.50465" fill="#095a5d"/>
+<circle cx="-92.6525" cy="121.0518" r="64.26676" fill="#095a5d"/>
+<circle cx="-61.3565" cy="-210.7270" r="64.27304" fill="#095a5d"/>
+<circle cx="-209.5258" cy="64.7192" r="65.47424" fill="#095a5d"/>
+<circle cx="-202.5074" cy="202.5074" r="72.49261" fill="#095a5d"/>
+<circle cx="202.3066" cy="-202.3066" r="72.69341" fill="#095a5d"/>
+<circle cx="4.0971" cy="-88.7576" r="74.14909" fill="#095a5d"/>
+<circle cx="-200.1121" cy="-200.1121" r="74.88793" fill="#095a5d"/>
+<circle cx="31.5592" cy="194.8076" r="80.19244" fill="#095a5d"/>
+<circle cx="193.3727" cy="193.3727" r="81.62735" fill="#095a5d"/>
+</g></g>
+</svg>

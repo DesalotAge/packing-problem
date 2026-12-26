@@ -1,0 +1,42 @@
+case_id,bound,reference,comparison,method,source_url,witness_sha256
+cci-488,23.835632343348358682672816949795326013940521256,23.8356354031,smaller,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,42ad95f090594244c0a11bc616aecae9b25e70574587b17e8843f4f375a43387
+cci-639,27.213010835155423,27.2130384875,smaller,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,4692c472c14bb3c0353c16a79a2160078e9214883364b1a87deb78d1841720ef
+cci-724,28.92407708118211714689694808606891286017489582,28.9239006760,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,aa021fb24b1ea03e13b39879fe967015291aa040e9922d440cd1dbf31db6f981
+cci-757,29.611714372471785771840878359616847917824610968,29.6103389062,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,986107214edae66acf513bc8fe3f6db507da518123f0e55f2b6f0b7015b586cb
+cci-808,30.563775482960182950252538941456236557730117859,30.5637535702,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,ea5b2841892f6c0e872c2555a9fe4d4dbd2cca485913d608ac1de59016a26156
+cci-825,30.849644964712781153312173593431754513717661216,30.8495815685,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,56a7ee7e9333f0791fc7dfa955e0f8f7806337c935c480b00850dc3c5ae4704c
+cci-842,31.157162888633116001141836112675767696590026197,31.1571632090,smaller,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,29022f2eeecb5fdf6e06ba3efd7dc1813556f5616bf0b7ce2bce597e62dc97f6
+cci-875,31.77128283294551006008006854080451238895996921,31.7712844909,smaller,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,6473cf27f27d0c74e91ba0a1fffb31da9e37a6deea4693dbd1d902e0e40fb5de
+cci-909,32.358556784355883,32.3502363776,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,e04cc71ea4f36fb4c27a6c682f94c399cd315bf2a81448ee159eb394c3da1ea0
+cci-926,32.653629261163225,32.6541100223,smaller,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,50b779ad3104f8c3ae29b880241b4e8c2219058b1ae8ac347251f3a0915206d9
+cci-1010,34.098437935255362,34.0970259514,larger,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,e0958048763388a6a9659dd5ef2d5ad6c9a1d57e619e2fda43b87a553e68f33d
+cci-1044,34.632547393708813104859262638457515254670078835,34.6325762667,smaller,lp-backtracking-v1 + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,d52408b4b14d4b4b391caed70d86ba28cc26b27e6fb2bceec08b9b316ed6a54d
+cci-1061,34.947875465483130527585350050934782901995195234,34.9462906614,larger,lp-backtracking-v1 + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,a6bdf055433a7069b3d431ce3feb1249103d524b04ccdaf3c4711bc39633303b
+cci-1111,35.716202729471867,35.7161903086,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,fa87b8b166a8b328e905d9901d21a79d8af023d1c0a0e7c1cee13078d5070823
+cci-1128,35.986078890592641998257333025849092019538569312,35.9860735658,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,2f870d2e2d030971dbe7d84763809dd33d25b293fefb975184361fa3ead4d212
+cci-1145,36.261216598916931,36.2638525400,smaller,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,9bd4fc3798c75bcaab2a474cd2d09f7aa1a5cb082086581c88cf13e26c6e0dc0
+cci-1196,37.063553040428452,37.0635260990,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,230ff781bc131b97cf20f4d918ac0e80b99fda5e4d2e704ab5e748ef508183a2
+cci-1246,37.802782067486199,37.7928351127,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,cde2b3461dfa6ab2608d0d890fe0223222506c2fcc6132d9289ffac451c389a6
+cci-1263,38.100720018093497,38.0701992371,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,9fb5cb3191182464c21e963b014989144f272822fb7f5ee3b031b0b8712efe12
+cci-1280,38.33538739010963100497627790383629263916830637,38.3290827164,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,9da7843c1a383c01f56b0d57a35a9dfa8f6aaaa77a990baa0570af83f4d12f18
+cci-1297,38.584319573628536559622465404430748641579267196,38.5808510339,larger,original mixed search + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,7d7000421496ca7be2e1ceda08c3a07d9fdd74dc67e8dad8249440b34b6e5c73
+cci-1398,40.025743737698114,40.0302785932,smaller,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,d94c729ef182c6aa5cbdb75c1e4f34b172d2be4441b8966ff3798309e62dc1be
+cci-1465,40.94958689037925441736705689435136808769612068,40.9484299185,larger,lp-backtracking-v1 + exact rational contraction,https://www.packomania.com/cci/txt/ratio.txt,bc65025c11660f01a4d7137834bddce6cffa3b7a317deca51155a9d34b872744
+cci-1482,41.136113121459182,41.1364512813,smaller,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,af84a81b6737514a9f77ce279955a479db88f7aa0790a1f91601bfc501973caa
+cci-1533,41.872040856982743,41.8703518781,larger,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,d0278d4f7d1f8e34d1c22cbbda8099a5d73f0039e52477e625559b056960d0f9
+cci-1566,42.311794206513149,42.3118071358,smaller,lp-backtracking-v1,https://www.packomania.com/cci/txt/ratio.txt,edf7eaa84836cc86670646acced1882997607657cfbdb6472e5bed59d16a4792
+cci-1583,42.56127435389196,42.5167391025,larger,adaptive_trust,https://www.packomania.com/cci/txt/ratio.txt,a610f36f85b84d7077796cac8bab3b7b97bb8ce7a39cfece62541d3e172e38cc
+csq-308,33.581624678890478,33.5816246791,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,78381d13569cb39643ea93e673e9d48ea607ffdec89f9a0a3076782aca4b2012
+csq-313,33.819647499114012,33.8196474999,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,dd8a3841454832db8192e4882e63300b6321f4710a8603aee3c119d2c1b43bf5
+csq-319,34.244701317255519,34.2447013176,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,d1a0bc207624f0c0308cc41fd07467e80dc1f064f674ca664fdbe6dbe50febbb
+csq-351,35.793675755773243,35.7936757560,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,ff67d5e24f1756297e267a7b2f96c22678fc17978d3a951d3520cf3d725fe47c
+csq-362,36.351199205078807,36.3511992053,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,2d869d6a5f31879a7fa76723552e8ea528eea9870d45f9f3d947c653d68f39e0
+csq-378,36.964387687820896,36.9643876881,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,d75923eda731dd40648220047d3bd9ae08d6eaf79813a369bccf2c46f681b920
+csq-384,37.480145181281927,37.4801451817,smaller,original mixed search,https://www.packomania.com/csq/txt/ratio.txt,8d7450ef9a7093684876aa58fea756bad6f435f82f1da6ffa0b3b29fc04f7f1b
+csqn-28,167.82033789070357,167.8203378909,smaller,original mixed search,https://www.packomania.com/csqn/txt/ratio.txt,36282de66dfec1b99a08e4d0c69dec2fccefea4f28479747571768993e76f002
+csqn-43,314.58206183730169,314.5820618381,smaller,original mixed search,https://www.packomania.com/csqn/txt/ratio.txt,5a293d16bdc1fe33aa2a0ebf19aff100b831f2b6d549c210f1fb46f1c9f99cda
+csqn-75,713.77493429122467,713.7749342916,smaller,original mixed search,https://www.packomania.com/csqn/txt/ratio.txt,f302f0c49005431afdac0f5cee937e8057e5c7cf8dd86318702922e39d227fcd
+csqn-82,815.20169433293995,815.2016943358,smaller,original mixed search,https://www.packomania.com/csqn/txt/ratio.txt,4a72f42c9df22cb84fd17abf84dc361fbba697026c7ea81551a75ea56e352fa5
+ccin-168,1332.5542464388957,1332.5542464402,smaller,original mixed search,https://www.packomania.com/ccin/txt/ratio.txt,4dec405fa8afe0835065f140181ebbab2087d8985862dcdfcd28f4fa9041504f
+ccin-191,1613.1368750447746,1613.1368750470,smaller,original mixed search,https://www.packomania.com/ccin/txt/ratio.txt,7f153e7744fd2b418afddd5d92333ed5f62faa6d536a62330d46de72d8853bb8
+dom-in-cir-16,3.6048183928634088,3.60481+,unresolved,joint_angle_slsqp,https://erich-friedman.github.io/packing/domincir/,d12127bf6fdd902b92e976164802a2129eb0c3c398e0581966ca428ef724b4c0

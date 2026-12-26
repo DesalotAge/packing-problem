@@ -1,0 +1,27 @@
+# Original study and generated campaign state
+/archive/
+/catalog/
+/reports/
+/results/
+/runs/
+/dist/
+/build/
+/FINAL_RESULTS.csv
+/FINAL_RESEARCH_REPORT.md
+/METHODS_AND_EXPERIMENTS.md
+/PUBLICATION_CANDIDATES.md
+/LOCAL_SOLVER_PHASE_REPORT.md
+*.sqlite3*
+*.controller.lock
+
+# Local development
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+.env
+.env.*

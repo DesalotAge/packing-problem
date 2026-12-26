@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<title>dom-in-tri-5 · Dominoes in a triangle · Numerical candidate</title>
+<rect width="600" height="600" rx="20" fill="#f3f6f9"/>
+<g transform="translate(300 300) scale(1 -1)">
+<polygon points="238.1570,-0.0000 -238.1570,275.0000 -238.1570,-275.0000" fill="white" stroke="#1b3047" stroke-width="3"/>
+<g stroke="white" stroke-width="2.600" stroke-linejoin="round">
+<polygon points="-238.1570,-174.3427 -63.8141,-174.3431 -63.8140,-87.1717 -238.1568,-87.1713" fill="#a34031"/>
+<polygon points="-238.1570,-87.1710 -63.8141,-87.1717 -63.8138,-0.0003 -238.1566,0.0004" fill="#ed8851"/>
+<polygon points="-11.6787,-43.5852 162.6642,-43.5858 162.6645,43.5856 -11.6784,43.5862" fill="#a34031"/>
+<polygon points="-186.0214,0.0002 -11.6785,-0.0001 -11.6784,87.1713 -186.0212,87.1716" fill="#ed8851"/>
+<polygon points="-238.1570,87.1724 -63.8141,87.1714 -63.8136,174.3428 -238.1565,174.3438" fill="#a34031"/>
+</g></g>
+</svg>
