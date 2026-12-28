@@ -4,6 +4,8 @@ How small can a circle be and still hold **1,398 disks of radius 1**? The disks 
 
 This was one of [598 packing problems](docs/gallery/README.md) we studied with AI assistance. AI helped design experiments, write the search algorithms and build independent checks. **Both search rounds and all 128 follow-up runs took place on November 1, 2026.**
 
+Link to the chat: https://chatgpt.com/s/cx_6b32027783dc8191b8141cb0e5bdea11
+
 ## Results
 
 On **December 26, 2026**, 55 days later, we compared the November layouts with the published bounds. **23 of 41 shortlisted layouts** still fit in smaller containers than [Packomania](https://www.packomania.com/) listed.
